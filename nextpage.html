@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Pink Page</title>
+
+<style>
+
+
+@keyframes bgMove {
+    0% { background-position: 0 0; }
+    100% { background-position: 200px 200px; }
+}
+
+/* Floating cute shapes */
+.float {
+    position: absolute;
+    font-size: 25px;
+    opacity: 0.7;
+    animation: rise 6s linear infinite;
+}
+
+@keyframes rise {
+    from { transform: translateY(100vh); opacity: 0; }
+    to { transform: translateY(-10vh); opacity: 1; }
+}
+</style>
+</head>
+
+<body>
+
+<script>
+/* Create floating hearts, stars, ribbons */
+const shapes = ["❤", "★", "✿", "❥", "♡", "💖"];
+
+for (let i = 0; i < 25; i++) {
+    let s = document.createElement("div");
+    s.className = "float";
+    s.textContent = shapes[Math.floor(Math.random() * shapes.length)];
+    s.style.left = Math.random() * 100 + "vw";
+    s.style.animationDuration = (4 + Math.random() * 5) + "s";
+    s.style.fontSize = (20 + Math.random() * 20) + "px";
+    document.body.appendChild(s);
+}
+</script>
+<!-- Cute message box -->
+<style>
+.note {
+    position: absolute;
+    bottom: 40px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80%;
+    padding: 18px 22px;
+    background: rgba(228, 6, 6, 0.45);
+    backdrop-filter: blur(6px);
+    border-radius: 18px;
+    font-family: 'Dancing Script', cursive;
+    font-size: 28px;
+    color: #251b1b;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(158, 153, 153, 0.15);
+}
+</style>
+
+<div class="note">
+   Love, you are my everything. I love you more than you love me. Yes yaar every small things, everysmaal fight makes me feel bad only because I need you for my life.Please my love be kind to me. I know sometimes I do silly stuff that irritates, I will surely apologize with for my mistakes but be kind to me at that time. I will be worse than a child at that moment I cant even handle a single word that hurts me at that moment, I will broke down completly at that moment love. I am saying this everytime and I saying this today too, I am not the one who loves you just becuase of your physical beauty I love your true soul. I will wait for you no matter what it takes. Please never say that you will leave me cause I am ready to change for you dear
+</div>
+
+</body>
+</html>
+

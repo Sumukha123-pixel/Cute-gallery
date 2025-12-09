@@ -7,6 +7,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Red Page</title>
+<button id="nextBtn" onclick="window.location.href='nextpage.html'">Next ❤️</button>
+
 <div class="video-poem-container">
   <!-- Left: Video -->
   <div class="video-wrapper">
@@ -87,6 +89,26 @@
     text-align: center;
     font-size: 20px;
   }
+}
+#nextBtn {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    padding: 10px 20px;
+    background-color: #ff8fa3;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    font-size: 18px;
+    font-family: 'Dancing Script', cursive;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    transition: 0.3s ease;
+}
+
+#nextBtn:hover {
+    transform: scale(1.1);
+    background-color: #ff6f8b;
 }
 
 </style>
