@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Welcome</title>
+  
+  <style>
+    body {
+      margin: 0;
+      background: #ffd7e8; /* soft pink */
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: "Poppins", sans-serif;
+    }
+
+    h1 {
+      font-size: 48px;
+      color: #ff4f8b;
+      margin: 0;
+    }
+    @keyframes float {
+    0%   { transform: translateY(0px) rotate(var(--rot)); }
+    50%  { transform: translateY(-10px) rotate(var(--rot)); }
+    100% { transform: translateY(0px) rotate(var(--rot)); }
+}
+
+.dome-gallery img {
+    animation-name: float;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-in-out;
+}
+
+  </style>
+</head>
+<body>
+    
+      <style>
+/* Dome gallery container */
+.dome-gallery {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 90vw;
+    height: 90vh;
+    transform: translate(-50%, -50%);
+    pointer-events: none; /* prevents clicking */
+}
+
+/* Each photo */
+.dome-gallery img {
+    position: absolute;
+    width: 110px;
+    height: 110px;
+    object-fit: cover;
+    border-radius: 18px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.18);
+    opacity: 0.92;
+}
+
+/* Dome positions (a smooth curved arc) */
+.d1 { top: 10%; left: 15%; --rot: -10deg; animation-duration: 4s; animation-delay: 0s; }
+.d2 { top: 12%; left: 33%; --rot: 5deg;  animation-duration: 5s; animation-delay: 0.2s; }
+.d3 { top: 15%; left: 52%; --rot: -3deg; animation-duration: 4.5s; animation-delay: 0.4s; }
+.d4 { top: 18%; left: 70%; --rot: 7deg;  animation-duration: 5.2s; animation-delay: 0.1s; }
+.d5 { top: 38%; left: 8%;  --rot: 4deg;  animation-duration: 4.3s; animation-delay: 0.3s; }
+.d6 { top: 42%; left: 25%; --rot: -6deg; animation-duration: 5.1s; animation-delay: 0.5s; }
+.d7 { top: 45%; left: 45%; --rot: 2deg;  animation-duration: 4.7s; animation-delay: 0.2s; }
+.d8 { top: 42%; left: 65%; --rot: -5deg; animation-duration: 5.3s; animation-delay: 0.4s; }
+.d9 { top: 38%; left: 82%; --rot: 4deg;  animation-duration: 4.9s; animation-delay: 0.1s; }
+.d10{ top: 65%; left: 18%; --rot: -4deg; animation-duration: 5s; animation-delay: 0.3s; }
+.d11{ top: 68%; left: 38%; --rot: 5deg;  animation-duration: 4.6s; animation-delay: 0.2s; }
+.d12{ top: 70%; left: 58%; --rot: -3deg; animation-duration: 5.2s; animation-delay: 0.5s; }
+.d13{ top: 65%; left: 77%; --rot: 6deg;  animation-duration: 4.8s; animation-delay: 0.1s; }
+
+</style>
+
+<div class="dome-gallery">
+    <img src="Images\IMG_20250629_220234_607.jpg" class="d1">
+    <img src="Images\IMG_20250629_220229_773.jpg" class="d2">
+    <img src="Images/IMG_20250629_220234_607.jpg" class="d3">
+    <img src="Images/IMG_20250629_220245_217.jpg" class="d4">
+    <img src="Images/IMG_20250629_220351_553.jpg" class="d5">
+    <img src="Images/IMG_20250629_220304_305.jpg" class="d6">
+    <img src="Images/IMG_20250629_220306_001.jpg" class="d7">
+    <img src="Images/IMG_20250629_220447_014.jpg" class="d8">
+    <img src="Images/IMG_20250629_220503_619.jpg" class="d9">
+    <img src="Images/IMG_20250629_220445_498.jpg" class="d10">
+    <img src="Images/IMG-20251130-WA0017.jpg" class="d11">
+    <img src="Images/IMG_20250629_220237_754.jpg" class="d12">
+    <img src="Images/IMG_20250629_220358_081.jpg" class="d13">
+</div>
+
+  <h1></h1>
+
+  
+</body>
+</html>
