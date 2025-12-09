@@ -2,7 +2,8 @@
 <html>
 <head>
   <title>Welcome</title>
-  
+  <button id="cutieBtn">Click Me Cutie 💖</button>
+
   <style>
     body {
       margin: 0;
@@ -29,6 +30,28 @@
     animation-name: float;
     animation-iteration-count: infinite;
     animation-timing-function: ease-in-out;
+}
+#cutieBtn {
+  position: fixed;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #ff85a2;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 25px;
+  font-family: 'Caveat', cursive;
+  font-size: 20px;
+  cursor: pointer;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  transition: transform 0.2s, background 0.2s;
+  z-index: 100;
+}
+
+#cutieBtn:hover {
+  background: #ff4d87;
+  transform: translateX(-50%) scale(1.1);
 }
 
   </style>
@@ -92,6 +115,11 @@
 </div>
 
   <h1></h1>
+<script>
+document.getElementById('cutieBtn').onclick = function() {
+    window.location.href = "cutie-page.html"; // new page to create
+}
+</script>
 
   
 </body>
